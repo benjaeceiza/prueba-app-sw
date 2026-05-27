@@ -1,16 +1,20 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- */
-
 package com.mycompany.app.prueba;
 
-/**
- *
- * @author benja
- */
+
+import com.mycompany.app.prueba.vista.MenuPrincipal; 
+
+
 public class AppPrueba {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        
+   
+        MenuPrincipal ventana = new MenuPrincipal();
+        
+        // 3. Truco: Centramos la ventana en la pantalla del usuario
+        ventana.setLocationRelativeTo(null);
+        
+        // 4. Hacemos visible el JFrame [cite: 88]
+        ventana.setVisible(true);
     }
 }
